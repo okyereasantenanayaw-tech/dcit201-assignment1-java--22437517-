@@ -300,4 +300,4 @@ NotificationTest.java:9: error: Notification is abstract; cannot be instantiated
 
 
 
-I used an AI assistant to break the assignment into phases and steps — read the Word document and turned each question into a checklist.
+I used an AI assistant to break the assignment into phases and steps — read the Word document and turned each question into a checklist and create a roadmap on what to do step by step but all code is written by me.
